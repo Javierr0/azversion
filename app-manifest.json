@@ -9,7 +9,7 @@
         "autoStartTasks": true,
         "autoCloseTasks": false,
         "requireAutomationConfirmation": true,
-        "enableSmartDistribution": true,
+        "enableSmartDistribution": false,
         "preserveAssignedHours": true,
         "enableRandomJitter": true,
         "runAtStartup": true
